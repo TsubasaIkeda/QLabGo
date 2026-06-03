@@ -1,0 +1,4 @@
+// 実機ビルド用。リポジトリ直下の Signing.local.xcconfig に Team ID を書く。
+#include? "../Signing.local.xcconfig"
+
+CODE_SIGN_STYLE = Automatic

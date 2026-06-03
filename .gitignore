@@ -1,0 +1,17 @@
+# Xcode / macOS
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# XcodeGen が project.yml から生成する成果物（構成元は project.yml）
+# clone 後は `xcodegen generate` で再生成する
+*.xcodeproj/
+
+# macOS
+.DS_Store
+
+# 署名（個人の Team ID）
+Signing.local.xcconfig

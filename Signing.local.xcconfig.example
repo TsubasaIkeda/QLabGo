@@ -1,0 +1,7 @@
+// このファイルを Signing.local.xcconfig にコピーし、YOUR_TEAM_ID を書き換えてください。
+//
+// Team ID の確認:
+//   キーチェーンアクセスを開き、Team 一覧の ID（10文字）
+// または Xcode でプロジェクトを開き、Signing の Team を一度選ぶと自動で入ります。
+//
+DEVELOPMENT_TEAM = YOUR_TEAM_ID
