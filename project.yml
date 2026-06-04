@@ -49,7 +49,7 @@ targets:
         INFOPLIST_KEY_CFBundleDisplayName: QLab GO
         SKIP_INSTALL: YES
         TARGETED_DEVICE_FAMILY: "4"
-        ASSETCATALOG_COMPILER_APPICON_NAME: ""
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
 schemes:
   QLabGo:
     build:
